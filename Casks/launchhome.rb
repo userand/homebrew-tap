@@ -1,6 +1,6 @@
 cask "launchhome" do
-  version "1.4.2"
-  sha256 "ea8b2d149fde552c418797717b91196498b81b7dc9a447648b8c9a6fae44c1f5"
+  version "1.4.3"
+  sha256 "b1d47dafb931d6dc484a9142c4169556141de5002080165b631c88cbde5ed735"
 
   url "https://dl.launchhome.app/releases/#{version}/LaunchHome-#{version}.dmg"
   name "LaunchHome"
